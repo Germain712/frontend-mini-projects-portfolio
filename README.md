@@ -9,10 +9,10 @@ Perfect for showcasing frontend skills on GitHub.
 
 ## 📁 Projects Included
 
-### 🎨 1. Color Flipper (Neon Fun)
+### 🎨 1. Colour Flipper (Neon Fun)
 
 Generates random background colours with a bright neon UI.  
-➡ `./color-flipper/`
+➡ `./colour-flipper/`
 
 ### 🔮 2. Palindrome Checker (Neon Purple × Teal)
 
