@@ -1,0 +1,127 @@
+:root {
+  --bg: #f2f4f7;
+  --white: #ffffff;
+  --grey-light: #e5e7eb;
+  --grey-dark: #4b5563;
+  --blue: #2563eb;
+  --blue-dark: #1e40af;
+  --radius: 12px;
+  --transition: 0.2s ease;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--grey-dark);
+  font-size: 1.8rem;
+}
+
+.input-area {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.label {
+  font-size: 1rem;
+  color: var(--grey-dark);
+}
+
+.input {
+  padding: 0.9rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--grey-light);
+  background: #f9fafb;
+  font-size: 1.1rem;
+  color: var(--grey-dark);
+  transition: var(--transition);
+}
+
+.input:focus {
+  border-color: var(--blue);
+  outline: none;
+}
+
+.btn {
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+  background: transparent;
+  border: 2px solid var(--blue);
+  color: var(--blue);
+}
+
+.btn:hover,
+.btn:focus {
+  background: var(--blue);
+  color: #fff;
+  outline: none;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.task {
+  background: #f9fafb;
+  padding: 0.9rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--grey-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.task.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete {
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius);
+  background: transparent;
+  border: 2px solid #ef4444;
+  color: #ef4444;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.delete:hover,
+.delete:focus {
+  background: #ef4444;
+  color: #fff;
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To‑Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="title">To‑Do List</h1>
+
+      <section class="input-area">
+        <label for="taskInput" class="label">Add a new task:</label>
+        <input
+          type="text"
+          id="taskInput"
+          class="input"
+          placeholder="Enter a task..."
+        />
+        <button id="addBtn" class="btn add" aria-label="Add task">Add</button>
+      </section>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

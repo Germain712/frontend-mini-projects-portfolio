@@ -1,0 +1,90 @@
+:root {
+  --bg: #0d0d0d;
+  --text: #ffffff;
+  --neon-pink: #ff2fd4;
+  --neon-blue: #2fd8ff;
+  --neon-green: #39ff14;
+  --radius: 14px;
+  --transition: 0.25s ease;
+  --shadow-neon: 0 0 12px var(--neon-pink), 0 0 24px var(--neon-blue);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px var(--neon-blue);
+}
+
+.display {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+
+#colourValue {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--neon-green);
+  text-shadow: 0 0 10px var(--neon-green);
+}
+
+.btn {
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--neon-pink), var(--neon-blue));
+  color: #000;
+  font-weight: bold;
+  transition: var(--transition);
+  box-shadow: var(--shadow-neon);
+}
+
+.btn:hover,
+.btn:focus {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 16px var(--neon-green),
+    0 0 32px var(--neon-blue);
+  outline: none;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 2.4rem;
+  }
+
+  #colorValue {
+    font-size: 1.8rem;
+  }
+}
