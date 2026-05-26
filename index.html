@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mini Projects</title>
+    <style>
+      :root {
+        --bg: #f2f4f7;
+        --white: #ffffff;
+        --grey-dark: #374151;
+        --blue: #2563eb;
+        --radius: 14px;
+        --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        --transition: 0.25s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+
+      body {
+        background: var(--bg);
+        padding: 2rem;
+        display: flex;
+        justify-content: center;
+      }
+
+      .container {
+        max-width: 900px;
+        width: 100%;
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 2rem;
+        color: var(--grey-dark);
+        font-size: 2.4rem;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .card {
+        background: var(--white);
+        padding: 1.5rem;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border-left: 6px solid var(--blue);
+      }
+
+      .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+      }
+
+      .card h2 {
+        margin-bottom: 0.5rem;
+        color: var(--grey-dark);
+        font-size: 1.4rem;
+      }
+
+      .card p {
+        margin-bottom: 1rem;
+        color: #555;
+        font-size: 1rem;
+      }
+
+      .card a {
+        text-decoration: none;
+        color: var(--blue);
+        font-weight: bold;
+        transition: var(--transition);
+      }
+
+      .card a:hover {
+        color: #1e40af;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Frontend Mini Projects</h1>
+
+      <div class="projects">
+        <div class="card">
+          <h2>🎨 Color Flipper</h2>
+          <p>Neon Fun theme — generates random background colours.</p>
+          <a href="./colour_flipper/index.html">View Project</a>
+        </div>
+
+        <div class="card">
+          <h2>🔮 Palindrome Checker</h2>
+          <p>Neon purple × teal theme — checks if text is a palindrome.</p>
+          <a href="./palindrome_checker/index.html">View Project</a>
+        </div>
+
+        <div class="card">
+          <h2>🟩 Random Joke Generator</h2>
+          <p>Matrix‑style hacker terminal with typing animation.</p>
+          <a href="./random-joke-generator/index.html">View Project</a>
+        </div>
+
+        <div class="card">
+          <h2>🧮 Calculator</h2>
+          <p>Professional neutral UI with solid blue buttons.</p>
+          <a href="./calculator/index.html">View Project</a>
+        </div>
+
+        <div class="card">
+          <h2>📝 To‑Do List App</h2>
+          <p>Clean corporate UI with blue outline buttons.</p>
+          <a href="./to-do-list-app/index.html">View Project</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
